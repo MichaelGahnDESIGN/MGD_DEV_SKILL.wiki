@@ -1,0 +1,40 @@
+# Workflow Release Check
+
+Ein Release-Check soll zeigen, ob ein Projekt in einem nachvollziehbaren Zustand
+ist. Es geht nicht nur darum, ob der Code läuft, sondern auch darum, ob Git,
+Dokumentation, Tests, Versionen und Deployment-Hinweise zusammenpassen.
+
+## Beispiel-Prompt
+
+```text
+Nutze den DEV-Skill und bereite einen Release-Check vor.
+Keine Live-Änderungen und keine Deployments ohne Rückfrage. Prüfe Git-Status,
+Remote-Stand, vorhandene Tests, Dokumentation und Browser-Smokes.
+```
+
+## Vorgehen
+
+1. Projektregeln lesen.
+2. `git status`, Branch, Remote und letzte Commits prüfen.
+3. Offene Änderungen einordnen.
+4. Versionen, Changelog und README prüfen.
+5. Vorhandene Tests, Lints oder Builds ausführen.
+6. Bei Webprojekten Browser-Smokes durchführen.
+7. Deployment- oder Backup-Hinweise prüfen.
+8. Abschlussbericht schreiben.
+
+## Gute Abschlussfragen
+
+- Ist der lokale Stand sauber?
+- Ist der Remote-Stand aktuell?
+- Gibt es uncommitted oder untracked Dateien?
+- Sind Tests gelaufen?
+- Gibt es bekannte Risiken?
+- Ist ein Backup vor Live-Änderungen notwendig?
+- Was muss ein Mensch vor dem Release entscheiden?
+
+## Ergebnis
+
+Ein guter Release-Bericht ist kurz, aber konkret. Er nennt nicht nur „alles gut“,
+sondern den geprüften Commit, die ausgeführten Befehle, gefundene Risiken und
+die nächsten Schritte.

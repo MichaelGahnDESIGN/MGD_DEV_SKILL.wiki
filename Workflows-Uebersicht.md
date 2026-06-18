@@ -11,6 +11,7 @@ Rahmen für mehrere wiederkehrende Projekt-Workflows.
 | [[Workflow Speicherplatz Sparen]] | Speicherfresser finden, ohne wichtige Daten zu löschen |
 | [[Workflow Release Check]] | Projekt für Übergabe, Merge, Release oder Deployment vorbereiten |
 | [[Workflow Browser Smokes]] | Weboberflächen mit Browser oder Playwright prüfen |
+| [[Workflow Changelog Pflegen]] | Änderungen so dokumentieren, dass Menschen und spätere Tools sie nutzen können |
 
 ## Gute Prompt-Struktur
 
@@ -27,6 +28,13 @@ Beispiel:
 Nutze den DEV-Skill und prüfe, ob dieses Projekt releasebereit ist.
 Keine Live-Änderungen, keine Löschungen und keine Datenbank-Migrationen ohne
 Rückfrage. Führe vorhandene Tests aus und schreibe am Ende einen knappen Bericht.
+```
+
+Für reine Changelog-Pflege reicht ein fokussierter Prompt:
+
+```text
+/dev-changelog aktualisiere die CHANGELOG.md anhand der aktuellen Git-Änderungen.
+Keine Secrets, internen Serverpfade oder personenbezogenen Daten aufnehmen.
 ```
 
 ## Sicherheitsregel

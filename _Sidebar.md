@@ -11,6 +11,7 @@
 - [[Workflow Speicherplatz Sparen]]
 - [[Workflow Release Check]]
 - [[Workflow Browser Smokes]]
+- [[Workflow Changelog Pflegen]]
 
 ## Sicherheit
 
@@ -19,4 +20,4 @@
 
 ## Repository
 
-- [DEV-Skill](https://github.com/MichaelGahnDESIGN/DEV-Skill)
+- [MGD-DEV-Skill](https://github.com/MichaelGahnDESIGN/MGD-DEV-Skill)

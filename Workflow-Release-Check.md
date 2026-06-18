@@ -23,6 +23,10 @@ Remote-Stand, vorhandene Tests, Dokumentation und Browser-Smokes.
 7. Deployment- oder Backup-Hinweise prüfen.
 8. Abschlussbericht schreiben.
 
+Wenn der Changelog gepflegt werden soll, kann der Agent zusätzlich den
+fokussierten Workflow [[Workflow Changelog Pflegen]] nutzen oder direkt mit
+`/dev-changelog` gestartet werden.
+
 ## Gute Abschlussfragen
 
 - Ist der lokale Stand sauber?

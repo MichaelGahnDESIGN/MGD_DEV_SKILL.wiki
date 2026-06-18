@@ -33,6 +33,7 @@ Live-Systemen ohne Rückfrage. Prüfe Git, Tests, Backups und Dokumentation.
 - [[Workflow Speicherplatz Sparen]]
 - [[Workflow Release Check]]
 - [[Workflow Browser Smokes]]
+- [[Workflow Changelog Pflegen]]
 - [[Sicherheit und Datenschutz]]
 - [[Projektanpassung]]
 

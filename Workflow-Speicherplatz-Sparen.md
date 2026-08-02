@@ -8,12 +8,15 @@ Dieser Workflow hilft, zuerst zu verstehen und erst danach zu löschen.
 
 ## Beispiel-Prompt
 
-```text
-Nutze den DEV-Skill und finde Speicherfresser in diesem Projekt.
-Bitte zuerst nur messen und berichten. Keine Dateien löschen, verschieben oder
-komprimieren. Markiere, was sicher reproduzierbar wirkt und was geprüft werden
-muss.
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```text
+> Nutze den DEV-Skill und finde Speicherfresser in diesem Projekt.
+> Bitte zuerst nur messen und berichten. Keine Dateien löschen, verschieben oder
+> komprimieren. Markiere, was sicher reproduzierbar wirkt und was geprüft werden
+> muss.
+> ```
 
 ## Vorgehen
 
@@ -27,31 +30,36 @@ muss.
 
 ## Typisch ungefährlicher
 
-Diese Dinge sind oft reproduzierbar, aber trotzdem projektabhängig:
-
-- Build-Ordner;
-- Paketmanager-Caches;
-- temporäre Testausgaben;
-- lokale Entwicklungsartefakte;
-- doppelte Exportdateien.
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Diese Dinge sind oft reproduzierbar, aber trotzdem projektabhängig:
+>
+> - Build-Ordner;
+> - Paketmanager-Caches;
+> - temporäre Testausgaben;
+> - lokale Entwicklungsartefakte;
+> - doppelte Exportdateien.
 
 ## Immer vorsichtig
 
-Diese Dinge nie blind löschen:
-
-- Backups;
-- Datenbankdumps;
-- Uploads und Medien;
-- Rechnungsdaten;
-- Audit-Logs;
-- Migrationsdateien;
-- Konfigurationsdateien;
-- unbekannte Dateien mit möglichen Secrets.
+> [!WARNING]
+> **⚠️ FALLSTRICK** — Diese Dinge nie blind löschen:
+>
+> - Backups;
+> - Datenbankdumps;
+> - Uploads und Medien;
+> - Rechnungsdaten;
+> - Audit-Logs;
+> - Migrationsdateien;
+> - Konfigurationsdateien;
+> - unbekannte Dateien mit möglichen Secrets.
 
 ## Cleanup-Prompt nach der Inventur
 
-```text
-Nutze die Inventarliste und schlage konkrete Cleanup-Schritte vor.
-Lösche nur eindeutig reproduzierbare Dateien und nur, wenn keine offenen Risiken
-mehr genannt sind. Alles andere bitte als manuelle Entscheidung markieren.
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```text
+> Nutze die Inventarliste und schlage konkrete Cleanup-Schritte vor.
+> Lösche nur eindeutig reproduzierbare Dateien und nur, wenn keine offenen Risiken
+> mehr genannt sind. Alles andere bitte als manuelle Entscheidung markieren.
+> ```

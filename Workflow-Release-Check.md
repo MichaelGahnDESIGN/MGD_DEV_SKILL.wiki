@@ -6,11 +6,14 @@ Dokumentation, Tests, Versionen und Deployment-Hinweise zusammenpassen.
 
 ## Beispiel-Prompt
 
-```text
-Nutze den DEV-Skill und bereite einen Release-Check vor.
-Keine Live-Änderungen und keine Deployments ohne Rückfrage. Prüfe Git-Status,
-Remote-Stand, vorhandene Tests, Dokumentation und Browser-Smokes.
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```text
+> Nutze den DEV-Skill und bereite einen Release-Check vor.
+> Keine Live-Änderungen und keine Deployments ohne Rückfrage. Prüfe Git-Status,
+> Remote-Stand, vorhandene Tests, Dokumentation und Browser-Smokes.
+> ```
 
 ## Vorgehen
 
@@ -29,16 +32,20 @@ fokussierten Workflow [[Workflow Changelog Pflegen]] nutzen oder direkt mit
 
 ## Gute Abschlussfragen
 
-- Ist der lokale Stand sauber?
-- Ist der Remote-Stand aktuell?
-- Gibt es uncommitted oder untracked Dateien?
-- Sind Tests gelaufen?
-- Gibt es bekannte Risiken?
-- Ist ein Backup vor Live-Änderungen notwendig?
-- Was muss ein Mensch vor dem Release entscheiden?
+> [!NOTE]
+> **👤 FÜR ENTWICKLER**
+>
+> - Ist der lokale Stand sauber?
+> - Ist der Remote-Stand aktuell?
+> - Gibt es uncommitted oder untracked Dateien?
+> - Sind Tests gelaufen?
+> - Gibt es bekannte Risiken?
+> - Ist ein Backup vor Live-Änderungen notwendig?
+> - Was muss ein Mensch vor dem Release entscheiden?
 
 ## Ergebnis
 
-Ein guter Release-Bericht ist kurz, aber konkret. Er nennt nicht nur „alles gut“,
-sondern den geprüften Commit, die ausgeführten Befehle, gefundene Risiken und
-die nächsten Schritte.
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Ein guter Release-Bericht ist kurz, aber konkret. Er nennt nicht nur „alles gut“,
+> sondern den geprüften Commit, die ausgeführten Befehle, gefundene Risiken und
+> die nächsten Schritte.

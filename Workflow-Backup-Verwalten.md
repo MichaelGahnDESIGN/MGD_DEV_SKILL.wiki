@@ -8,12 +8,15 @@ etwas zu löschen.
 
 ## Beispiel-Prompt
 
-```text
-Nutze den DEV-Skill und prüfe die vorhandenen Backup-Hinweise in diesem Projekt.
-Erstelle zuerst nur eine Inventarliste. Keine Backups löschen, verschieben oder
-überschreiben. Dokumentiere, welche Backup-Familien erkennbar sind und welche
-Restore-Fragen offen bleiben.
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```text
+> Nutze den DEV-Skill und prüfe die vorhandenen Backup-Hinweise in diesem Projekt.
+> Erstelle zuerst nur eine Inventarliste. Keine Backups löschen, verschieben oder
+> überschreiben. Dokumentiere, welche Backup-Familien erkennbar sind und welche
+> Restore-Fragen offen bleiben.
+> ```
 
 ## Vorgehen
 
@@ -27,19 +30,23 @@ Restore-Fragen offen bleiben.
 
 ## Was der Agent nicht tun sollte
 
-- keine Backups löschen;
-- keine Datenbankdumps öffnen, wenn sensible Daten enthalten sein könnten;
-- keine privaten Pfade oder Serverdetails in öffentliche Dokumentation schreiben;
-- keine Restore-Annahmen erfinden;
-- keine Live-Systeme anfassen, nur weil ein Backup vorhanden wirkt.
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> - keine Backups löschen;
+> - keine Datenbankdumps öffnen, wenn sensible Daten enthalten sein könnten;
+> - keine privaten Pfade oder Serverdetails in öffentliche Dokumentation schreiben;
+> - keine Restore-Annahmen erfinden;
+> - keine Live-Systeme anfassen, nur weil ein Backup vorhanden wirkt.
 
 ## Ergebnis
 
-Ein guter Bericht enthält:
-
-- gefundene Backup-Familien;
-- letzte erkennbare Backup-Zeitpunkte;
-- Hinweise auf Vollständigkeit oder Lücken;
-- vorhandene Hashes oder Prüfsummen;
-- offenen Restore-Pfad;
-- klare Empfehlung, was vor Cleanup oder Deployment noch geprüft werden muss.
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Ein guter Bericht enthält:
+>
+> - gefundene Backup-Familien;
+> - letzte erkennbare Backup-Zeitpunkte;
+> - Hinweise auf Vollständigkeit oder Lücken;
+> - vorhandene Hashes oder Prüfsummen;
+> - offenen Restore-Pfad;
+> - klare Empfehlung, was vor Cleanup oder Deployment noch geprüft werden muss.

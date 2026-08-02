@@ -5,6 +5,9 @@ Rahmen für mehrere wiederkehrende Projekt-Workflows.
 
 ## Häufige Workflows
 
+> [!NOTE]
+> **👤 FÜR ENTWICKLER** — Übersicht der Workflows und ihrer Ziele:
+
 | Workflow | Ziel |
 | --- | --- |
 | [[Workflow Backup Verwalten]] | Backups prüfen, einordnen und sicher dokumentieren |
@@ -24,21 +27,28 @@ Ein guter Prompt enthält vier Dinge:
 
 Beispiel:
 
-```text
-Nutze den DEV-Skill und prüfe, ob dieses Projekt releasebereit ist.
-Keine Live-Änderungen, keine Löschungen und keine Datenbank-Migrationen ohne
-Rückfrage. Führe vorhandene Tests aus und schreibe am Ende einen knappen Bericht.
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```text
+> Nutze den DEV-Skill und prüfe, ob dieses Projekt releasebereit ist.
+> Keine Live-Änderungen, keine Löschungen und keine Datenbank-Migrationen ohne
+> Rückfrage. Führe vorhandene Tests aus und schreibe am Ende einen knappen Bericht.
+> ```
 
 Für reine Changelog-Pflege reicht ein fokussierter Prompt:
 
-```text
-/dev-changelog aktualisiere die CHANGELOG.md anhand der aktuellen Git-Änderungen.
-Keine Secrets, internen Serverpfade oder personenbezogenen Daten aufnehmen.
-```
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN**
+>
+> ```text
+> /dev-changelog aktualisiere die CHANGELOG.md anhand der aktuellen Git-Änderungen.
+> Keine Secrets, internen Serverpfade oder personenbezogenen Daten aufnehmen.
+> ```
 
 ## Sicherheitsregel
 
-Wenn du unsicher bist, starte lesend. Ein Agent kann sehr viel schneller prüfen
-als ein Mensch. Er sollte aber nicht schneller löschen, deployen oder sensible
-Daten ausgeben.
+> [!TIP]
+> **🤖 FÜR KI-AGENTEN** — Wenn du unsicher bist, starte lesend. Ein Agent kann sehr viel schneller prüfen
+> als ein Mensch. Er sollte aber nicht schneller löschen, deployen oder sensible
+> Daten ausgeben.

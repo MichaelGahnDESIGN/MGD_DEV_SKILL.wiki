@@ -30,6 +30,11 @@ Wenn der Changelog gepflegt werden soll, kann der Agent zusätzlich den
 fokussierten Workflow [[Workflow Changelog Pflegen]] nutzen oder direkt mit
 `/dev-changelog` gestartet werden.
 
+Wenn stattdessen wenig Kontextfenster oder Nutzungslimit übrig ist und
+schrittweise, sofort deployte Fortschritte wichtiger sind als ein
+vollständiger Release-Check, ist [[Workflow Dev Fast]] (`/dev-fast`) die
+passendere, bewusst weniger gründliche Alternative.
+
 ## Gute Abschlussfragen
 
 > [!NOTE]

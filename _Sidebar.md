@@ -12,6 +12,7 @@
 - [[Workflow Release Check]]
 - [[Workflow Browser Smokes]]
 - [[Workflow Changelog Pflegen]]
+- [[Workflow Dev Fast]]
 
 ## Sicherheit
 

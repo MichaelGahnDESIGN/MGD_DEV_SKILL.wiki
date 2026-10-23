@@ -54,3 +54,8 @@ passendere, bewusst weniger gründliche Alternative.
 > **👤 FÜR ENTWICKLER** — Ein guter Release-Bericht ist kurz, aber konkret. Er nennt nicht nur „alles gut“,
 > sondern den geprüften Commit, die ausgeführten Befehle, gefundene Risiken und
 > die nächsten Schritte.
+
+
+Seit v1.4.0 gibt es zusätzlich den eigenständigen [Fast-dev-Skill](Workflow-Fast-Dev).
+Ist die Veröffentlichung beauftragt, gehört der [Release-Abschluss](Workflow-Release-Erstellen)
+mit geprüftem Paket und tatsächlichem GitHub-Release auch im schnellen Ablauf dazu.

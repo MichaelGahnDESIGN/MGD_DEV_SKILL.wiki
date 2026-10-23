@@ -85,3 +85,8 @@ Teilschritt.
 > - wohin committet/deployt wurde;
 > - ob `/todo` verzahnt wurde oder ein Hinweis darauf erfolgt ist;
 > - was als Nächstes ansteht, falls die Arbeit fortgesetzt wird.
+
+
+Seit v1.4.0 gibt es zusätzlich den eigenständigen [Fast-dev-Skill](Workflow-Fast-Dev).
+Ist die Veröffentlichung beauftragt, gehört der [Release-Abschluss](Workflow-Release-Erstellen)
+mit geprüftem Paket und tatsächlichem GitHub-Release auch im schnellen Ablauf dazu.

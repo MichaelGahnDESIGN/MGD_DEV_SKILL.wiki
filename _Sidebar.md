@@ -13,6 +13,8 @@
 - [[Workflow Browser Smokes]]
 - [[Workflow Changelog Pflegen]]
 - [[Workflow Dev Fast]]
+- [Fast-dev: eigenständiger Begleit-Skill](Workflow-Fast-Dev)
+- [Release-Version veröffentlichen](Workflow-Release-Erstellen)
 
 ## Sicherheit
 

@@ -15,6 +15,8 @@ Rahmen für mehrere wiederkehrende Projekt-Workflows.
 | [[Workflow Release Check]] | Projekt für Übergabe, Merge, Release oder Deployment vorbereiten |
 | [[Workflow Browser Smokes]] | Weboberflächen mit Browser oder Playwright prüfen |
 | [[Workflow Changelog Pflegen]] | Änderungen so dokumentieren, dass Menschen und spätere Tools sie nutzen können |
+| [Fast-dev](Workflow-Fast-Dev) | Freigegebene Umsetzung mit kurzem Playbook und gezielten Prüfungen |
+| [Release erstellen](Workflow-Release-Erstellen) | Version, Paket, Tag und tatsächlichen GitHub-Release abschließen |
 | [[Workflow Dev Fast]] | Schnell, tokensparend und schrittweise deployen, wenn Kontext oder Nutzungslimit knapp sind |
 
 ## Gute Prompt-Struktur

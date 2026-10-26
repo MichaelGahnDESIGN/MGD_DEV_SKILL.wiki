@@ -55,3 +55,5 @@ Für reine Changelog-Pflege reicht ein fokussierter Prompt:
 > **🤖 FÜR KI-AGENTEN** — Wenn du unsicher bist, starte lesend. Ein Agent kann sehr viel schneller prüfen
 > als ein Mensch. Er sollte aber nicht schneller löschen, deployen oder sensible
 > Daten ausgeben.
+
+- [Verbindliches Playbook für Dev und Fast-dev](Workflow-Playbook)

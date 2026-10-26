@@ -24,3 +24,5 @@
 ## Repository
 
 - [MGD_DEV_SKILL](https://github.com/MichaelGahnDESIGN/MGD_DEV_SKILL)
+
+- [Verbindliches Playbook für Dev und Fast-dev](Workflow-Playbook)

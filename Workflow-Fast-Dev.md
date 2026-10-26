@@ -15,7 +15,15 @@ Die vollständigen Pfade und Update-Befehle stehen in der
 
 - Codex: `$fast-dev`; keine automatische Erkennung von `.codex/commands` voraussetzen.
 - Claude Code: `/fast-dev` über den installierten Skill beziehungsweise die mitgelieferte Befehlsvorlage.
-- `/dev-fast` bleibt als bestehender verkürzter DEV-Ablauf erhalten.
+- `/dev-fast` ist der kompatible Alias desselben schnellen Ablaufs.
+
+## Verbindliches Playbook
+
+Bei jedem Aufruf gilt der [Playbook-Vertrag](Workflow-Playbook): zuerst Ziel,
+Grundlinie und geordnete Schritte planen, vor jedem Schritt Voraussetzungen
+abgleichen und danach Status sowie Beleg eintragen. Beim Fortsetzen Git und
+Zielstand neu vergleichen. Planänderungen vor ihrer Ausführung begründen.
+Die Vorlage liegt im installierten Ordner `fast-dev/references/`.
 
 ## Beispiel
 

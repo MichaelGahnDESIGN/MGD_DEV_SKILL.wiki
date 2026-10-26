@@ -48,3 +48,5 @@ Git-Stand, Testbefehle und Betriebsinformationen im aktuellen Repository lesen.
 
 Das Ziel ist kein blindes Automatisieren. Das Ziel ist ein sauberer,
 nachvollziehbarer Arbeitsstand.
+
+- [Verbindliches Playbook für Dev und Fast-dev](Workflow-Playbook)

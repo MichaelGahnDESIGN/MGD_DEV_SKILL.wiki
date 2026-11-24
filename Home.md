@@ -9,6 +9,10 @@ nicht einfach losrennen, sondern nachvollziehbar und vorsichtig arbeiten.
 Dieses Wiki erklärt die Idee hinter dem Skill und zeigt typische Workflows, die
 du direkt mit Claude Code, ChatGPT Codex oder anderen AI-Agenten nutzen kannst.
 
+## Erweiterte Skills automatisch abgleichen
+
+Bei der Erstinstallation prüft der DEV-Skill Hallmark, ECC Core und Superpowers und richtet fehlende Komponenten aus ihren offiziellen GitHub-/Marketplace-Quellen ein. Der lokale Skill-Update-Ablauf aktualisiert dieselben Komponenten. Bestehende Nutzeranpassungen werden dabei nicht überschrieben; erforderliche Plugin-Vertrauensentscheidungen bleiben beim jeweiligen Agenten.
+
 ## Schnellstart
 
 Wenn der Skill installiert ist, kannst du ihn zum Beispiel so nutzen:
